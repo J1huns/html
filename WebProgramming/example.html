@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+
+	<title> HTML5 Basic Page </title>
+
+	<style>
+		table, th, td {
+			border: 1px solid black;
+			border-collapse: collapse;
+		}
+
+		td { width: 100px; }
+
+	</style>
+
+</head>
+
+<body>
+
+	<h1>test</h1>
+	<h2>test</h2>
+	<h3>test</h3>
+
+	<p>test</p>
+	<b>test</b><br>
+	<i>test</i><br>
+	<em>test</em>
+	<p>test</p>
+	<em>test</em>
+	<code>test code</code><br>
+	<p>divide</p>
+
+	<sup>test</sup>
+	<p>divide</p>
+	<sub>test</sub>
+
+	<p><b>이것은 볼드체</b><i>이것은 이탤릭</i><em>이것은 강조</em><code>이것은 code</code><sup> 이것은 위로 올림</sup>문장한번나눠주고<sub>이것은 아래</sub>
+		<hr>한번 나눠주고<br>
+	뭐하노</p>
+
+	<hr />
+	<p> &nbsp;<br>&lt;<br>&gt;<br><br>&quot;<br>&amp;</p>
+
+
+	<ul> 
+		<li>test1</li>
+		<li>test2</li>
+		<li>test3</li>
+	</ul>
+
+	<ol type = "i">
+		<li>test1</li>
+		<li>test2</li>
+		<li>test3</li>
+	</ol>
+
+	<a href="https://www.youtube.com/" target="_blank"> 이것은 테스트입니다.</a>
+	<hr />
+
+	<a href="#section1"> 섹션 1 이동 링크</a>
+	<hr />
+	<br>
+	<a href="#section2"> 섹션 2 이동 링크</a>
+	<br>
+	<a id="section1"> 섹션 1</a>
+	<br>	
+	<br>
+
+	<a id="section2"> 섹션 2</a>
+
+	<h1> testIMG</h1>
+	<img id = "img1" src="430x280.svg" alt = "testIMG" width = "430" height = "230">
+
+	<table border = "1">
+		<caption>
+			Test표 만들기
+		</caption>
+		<tr>
+			<th>1</th>
+			<th>2</th>
+			<th>3</th>
+		</tr>
+		<tr>
+			<td rowspan = "2">test1</td>
+			<td>test2</td>
+			<td>test3</td>
+		</tr>
+
+		<tr>
+			<td colspan = "2">ex1</td>
+			
+			
+		</tr>
+
+	</table>
+
+	<hr />
+	<p> 테이블 실습하기</p>
+
+	<table border = "1">
+
+		<caption>Table Example</caption>
+		<tr>
+			<th colspan = "3">Table Data</th>
+			<th rowspan = "3">Table Data</th>
+		</tr>
+
+		<tr>
+			<td style = "background-color: yellow;">Table Data</td>
+			<td rowspan = "2">Table Data</td>
+			<td>Table Data</td>
+
+		</tr>
+
+		<tr>
+			<td>Table Data</td>
+			<td>Table Data</td>
+		</tr>
+
+	</table>
+
+	<br>
+	<br>
+
+	<h2> 회원가입 실습 </h2>
+	<form name = "register" action = "input.jsp" method = "post">
+	<table>
+		<tr>
+			<td> 아이디:</td>
+			<td> <input type = "text" id = "ID" name = "ID" size = "15" maxlength="12"></td>
+			</tr>
+			<tr>
+				<td>이름: </td>
+				<td><input type = "text" id = "name" name = "name" size = "15" maxlength="12"></td>
+			</tr>
+			<tr>
+				<td>비밀번호: </td>
+				<td><input type = "password" id = "password" name = "password" size = "15" maxlength="15">
+				</td>
+			</tr>
+
+			<tr>
+				<td>성별: </td>
+				<td><input type = "radio" name = "gender" id = "gender" value = "male">남성
+				<input type = "radio" name = "gender" id = "gender" value = "female">여성 </td>
+			</tr>
+
+			<tr>
+				<td>휴대전화:</td>
+				<td><select name = "phone1" id = "phoneNum">
+					<option value = "010">010</option>
+					<option value = "011">011</option>
+					<option value = "012">012</option>
+					<option value = "013">013</option>
+				</select>
+				- <input type = "text" name = "phoneNum" id = "phone2" size = "4" maxlength="4">
+				- <input type = "text" name = "phoneNum" id = "phone3" size = "4" maxlength="4"></td>
+			</tr>
+
+			<tr>
+				<td>주소: </td>
+				<td><input type="text" name="address" id = "address" size = "100" maxlength="100" ></td>
+			</tr>
+			<tr>
+				<td>취미:</td>
+				<td><input type = "checkbox" name = "music" id ="music" value = "music">음악감상
+				<input type = "checkbox" name = "book" id ="book" value = "book">독서
+				<input type = "checkbox" name = "shopping" id ="shopping" value = "shopping">쇼핑
+				<input type = "checkbox" name = "exercise" id ="exercise" value="exercise">운동</td>
+			</tr>
+			<tr>
+				<td>자기소개:</td>
+				<td><textarea name = "introducing" id = "introducing" rows = "5" cols="60"></textarea></td>
+			</tr>
+
+		</table>
+
+		<input type = "button" name = "sure" class = "sure" value = "회원가입" onclick="show();">
+		<input type = "reset" value = "다시하기">
+
+		</form>
+
+		
+
+	</body>
+
+	</html>

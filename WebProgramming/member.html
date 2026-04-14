@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title> HTML </title>
+	<style> 
+		table, th, td {
+			border: 1px solid black;
+			border-collapse: collapse;
+		}
+		td {
+			width: 100px;
+			text-align: left;
+		}
+	</style>
+	<script>
+		function show(){
+			const form = document.member;
+			const id = form.id.value;
+			const name = form.name.value;
+			const gender = form.gender.value;
+			const cell = form.phone1.value +  form.phone2.value + form.phone3.value;
+			const address = form.address.value;
+			const hobby = form.hobby;
+			const hlength = hobby.length;
+
+			let hobbyStr = "";
+			for(let i = 0; i < hlength; i++)
+			{
+				if(hobby[i].checked)
+					hobbyStr += hobby[i].value + " ";
+			}
+			let str = id + "\n" + name + "\n" + gender + "\n";
+			str += cell + "\n" + address + "\n" + hobbyStr;
+			alert(str);
+		}
+	</script>
+
+</head>
+<body>
+	<h2>
+		회원가입
+	</h2>
+
+	<form name="member" action="input.jsp" method="post">
+		<table>
+			<tr>
+				<td>아이디:</td>
+				<td>
+					<input type="text" name="id" size="15" maxlength="12"><br>
+				</td>
+			</tr>
+			<tr>
+				<td>이름:</td>
+				<td>
+					<input type="text" name="name" size="15" maxlength="12" /><br>
+				</td>
+			</tr>
+			<tr>
+				<td>비밀번호:</td>
+				<td>
+					<input type="password" name="password" size="15" maxlength="10" /><br>
+				</td>
+			</tr>
+			<tr>
+				<td>성별:</td>
+				<td>
+					<input type="radio" name="gender" value="male" checked>남 
+					<input type="radio" name="gender" value="female">여
+				</td>
+			</tr>
+
+			<tr>
+				<td>휴대전화:</td>
+				<td>
+					<select name="phone1">
+						<option value="">선택</option>
+						<option value="010">010</option>
+						<option value="011">011</option>
+						<option value="012">012</option>
+						<option value="013">013</option>
+						<option value="014">014</option>
+					</select>
+					<input type="text" name="phone2" size="4" maxlength="4">
+					<input type="text" name="phone3" size="4" maxlength="4">
+				</td>
+			</tr>
+			<tr>
+				<td>주소:</td>
+				<td><input type="text" name="address" size="100" maxlength="100"></td>
+			</tr>
+			<tr>
+				<td>취미:</td>
+				<td>
+					<input type="checkbox" name="hobby" value="listening"> 음악감상 
+					<input type="checkbox" name="hobby" value="reading"> 독서 
+					<input type="checkbox" name="hobby" value="shopping"> 쇼핑 
+					<input type="checkbox" name="hobby" value="exercise"> 운동 
+					<input type="checkbox" name="hobby" value="eating"> 식사
+					<input type="checkbox" name="hobby" value="game"> 게임  
+				</td>
+			</tr>
+			<tr>
+				<td>자기소개:</td>
+				<td><textarea name="introducing" rows="5" cols="60"></textarea></td>
+			</tr>
+		</table>
+
+		<input type="button" value="회원 가입" onclick="show();">
+		<input type="reset" value="다시 작성"> 
+	</form>
+</body>
+</html>

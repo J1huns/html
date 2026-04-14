@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>
+		HTML5 Basic Page
+
+	</title>
+	<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+
+	<style>
+		*{
+			margin: 0px;
+			padding: 0px;
+		}
+		body{
+			font-family: 'Times New Roman', serif;
+			width: 960px; margin: 0px auto;
+		}
+		li{list-style: none;}
+		a{text-decoration: none;}
+		img{border: 0px;}
+		header{
+			width: 960px;
+			height: 160px;
+			margin: 0px auto;
+			position: relative;
+		}
+		nav > ul{
+			display: flex;
+		}
+		nav > ul > li > a{
+			display: block;
+			width: 100px;
+			height: 20px;
+			padding: 10px;
+			text-align: center;
+			line-height: 20px;
+			border: 1px solid blue;
+		}      nav > ul > li > a:hover{
+			color: white;
+			background-color: black;
+		}
+		nav{
+			position: absolute;
+			left: 0px;
+			bottom: 0px;
+		}
+		nav ul li:first-child a {
+			border-radius: 15px 0 0 15px;
+		}
+		nav ul li:last-child a {
+			border-radius: 0 15px 15px 0;
+		}
+		#title{
+			font-family: "Black Han Sans", serif;
+			position: absolute;
+			right: 20px;
+			top: 30px;
+		}
+		#content{
+			display: flex;
+			width: 960px;
+			margin: 0 auto;
+			flex-direction: row;
+			justify-content: space-between;
+		}
+		#fbox {
+			width: 100px;
+			height: 100px;
+			background-color: yellow;
+			margin-top: 120px;
+
+			position: absolute;
+			left: 30%;
+			top: 20%;
+		}
+		#content > section{
+			width: 720px;
+			height: 500px;
+
+		}
+		aside{
+			width: 230px;
+			height: 500px;
+		}
+		#footer{
+			text-align: center;
+			font-size: 30px;
+			font-weight: bold;
+		}
+
+		input:nth-of-type(1) {display: none;}
+		input:nth-of-type(1) ~ div:nth-of-type(1) {display: none;}
+		input:nth-of-type(1):checked ~ div:nth-of-type(1) {display:block; }
+		input:nth-of-type(2) {display: none;}
+		input:nth-of-type(2) ~ div:nth-of-type(2) {display: none;}
+		input:nth-of-type(2):checked ~ div:nth-of-type(2) {display:block; }
+		input:nth-of-type(1):checked ~ section.tab-title > label:nth-of-type(1) {
+			background: white;
+			color: black;
+		}
+		input:nth-of-type(2):checked ~ section.tab-title > label:nth-of-type(2) {
+			background: white;
+			color: black;
+		}
+		section.tab-title { display: flex; }
+		section.tab-title > label {
+			display: block;
+			width: 100px;
+			height: 30px;
+			line-height: 30px;
+			text-align: center;
+			border: 1px solid black;
+
+			background: black;
+			color: white;
+		}
+		.item { width:182px;
+			padding: 10px;
+			border: 1px solid black;
+			border-top: none;
+		}
+		.item a{
+			display:flex;
+		}
+		.description {
+			margin-left: 10px;
+		}
+		.description > strong {
+			display: block;  
+			width: 120px;
+			white-space: nowrap;
+			overflow: hidden;
+			text-overflow: ellipsis;
+		}
+	</style>
+
+</head>
+<body>
+
+	<header id = "main-header">
+		<div id = "title">
+			<h1> Weekly Hot Issues</h1>
+		</div>
+
+		<nav>
+			<ul>
+				<li><a href= "#">영화</a></li>
+				<li><a href= "#">드라마</a></li>
+				<li><a href= "#">TV예능</a></li>
+				<li><a href= "#">다큐멘터리</a></li>
+				<li><a href= "#">뉴스</a></li>
+
+			</ul>
+		</nav>
+	</header>
+	
+	<div id = "content">
+		<section>
+			<div id="fbox"></div>
+		</section>
+
+		<aside>
+			<input id=song type=radio name=tab checked=checked >
+			<input id=movie type=radio name=tab >
+			<section class=tab-title>
+				<label for=song> Song Top 5 </label>
+				<label for=movie> Movie Top 5 </label>
+			</section>
+			<div class=tab-item>
+				<ul>
+					<li class = "item"><a href=#><div class = "thumbnail"><img src="https://placehold.co/45X45">
+					</div>
+					<div class = "description">
+						<strong> 부디 </strong> </div></a>	
+						<li class = "item"><a href=#><div class = "thumbnail"><img src="https://placehold.co/45X45">
+						</div>
+						<div class = "description">
+							<strong> 모래성 </strong> </div></a>	
+							<li class = "item"><a href=#><div class = "thumbnail"><img src="https://placehold.co/45X45">
+							</div>
+							<div class = "description">
+								<strong> 내 생애 가장 행복한 시간 </strong> </div></a>	
+								<li class = "item"><a href=#><div class = "thumbnail"><img src="https://placehold.co/45X45">
+								</div>
+								<div class = "description">
+									<strong> 독 </strong> </div></a>	
+									<li class = "item"><a href=#><div class = "thumbnail"><img src="https://placehold.co/45X45">
+									</div>
+									<div class = "description">
+										<strong> 비행 </strong> </div></a>	
+									</ul>
+								</div>
+								<div class=tab-item>
+									<ul>
+										<li class = "item"><a href=#><div class = "thumbnail"><img src="https://placehold.co/45X45">
+										</div>
+										<div class = "description">
+											<strong> 너의 이름은 </strong> </div></a>	<li class = "item"><a href=#><div class = "thumbnail"><img src="https://placehold.co/45X45">
+											</div>
+											<div class = "description">
+												<strong> 어벤져스 </strong> </div></a>	<li class = "item"><a href=#><div class = "thumbnail"><img src="https://placehold.co/45X45">
+												</div>
+												<div class = "description">
+													<strong> 비긴 어게인 </strong> </div></a>	<li class = "item"><a href=#><div class = "thumbnail"><img src="https://placehold.co/45X45">
+													</div>
+													<div class = "description">
+														<strong> 어바웃타임 </strong> </div></a>	<li class = "item"><a href=#><div class = "thumbnail"><img src="https://placehold.co/45X45">
+														</div>
+														<div class = "description">
+															<strong> 인터스텔라 </strong> </div></a>	
+														</ul>
+													</div>
+												</aside>
+											</div>
+
+											<footer id = "footer">
+												<p>정지훈</p>
+											</footer>
+
+
+										</body>
+
+										</html>

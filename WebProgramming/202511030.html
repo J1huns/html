@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>
+		HTML5 Basic Page
+	</title>
+
+	<style>
+
+		* {font-family:'맑은고딕',Gothic,sans-serif;
+			margin: 0;
+			padding: 0;}
+
+			a {text-decoration: none;}
+			body {background-color: #FFE4E1;
+				width:960px;
+				margin: 0 auto 0 auto;
+			}
+			li {list-style: none;}
+
+			#wrapper {background-color: white;
+				padding: 10px 20px;
+				margin-top: 40px;
+			}
+		
+			#header {padding: 40px 50px;
+			}
+			#navigation {
+				margin-bottom: 20px;
+				border-top: 1px solid #C9C9C9;
+				border-bottom: 1px solid #C9C9C9;
+				height: 40px;
+				display:flex;
+				justify-content: space-between;
+
+			}
+			.title {color: #191919; font-size: 30px; }
+			.subtitle {color: #383838; font-size: 15px;}
+			.article-title {font-size: 25px;}
+			.article-date {font-size: 13px;}
+			.article-body {font-size: 14px;}
+			.aside-list li a {color: orange; font-size :13px;}
+			.aside-list > h3 {color: blue; font-size: 15px;}
+			#footer > a {color: #282828; font-size: 20px; font-weight: bold;}
+			#footer{
+				background-color: #FF9D6E;
+				height: 50px;
+				text-align: center;
+				line-height: 50px;
+				margin: 10px 0 0 0;
+
+			}
+
+			.outer-menu {
+				display: flex;
+
+			}
+
+			.outer-menu-item{
+				display: block;
+				height: 30px;
+				width: 80px;
+				padding: 5px 20px;
+				text-align: center;
+				line-height: 30px;
+				
+			}
+			.outer-menu-item:hover { 
+				background-color: #FF9D6E;
+				color: #282828; 
+				font-weight: bold;
+
+			}
+
+			.pull-right input[type = text]:focus {background: yellow;}
+			.pull-right{
+				padding: 7px;
+				height: 26px;
+				display: flex;
+			}
+
+			
+			.input-search{
+				display: block;
+				height: 24px;
+				width: 120px;
+				padding-left: 10px;
+				border: 1px solid #CCCCCC;
+				border-radius:15px 0px 0px 15px;
+				outline: 0;
+
+			}
+			.input-search:focus{
+				outline: 0;
+			}
+
+			.input-search-submit{
+				
+				display: block;
+				height: 26px;
+				width: 50px;
+				border: 1px solid #CCCCCC;
+				border-radius: 0 15px 15px 0;
+			}
+
+			article{
+				padding: 0px 10px 20px 10px;
+				border-bottom: 1px solid #C9C9C9;
+				
+			}
+			.article-header{
+				padding: 20px 0px;
+			}
+
+			#content {
+				display:flex;
+				justify-content: space-between;
+			}
+
+			#main-section{
+				width: 710px;
+				
+			}
+
+			#main-aside {
+				width:200px;
+			}
+
+
+
+		</style>
+
+	</head>
+
+	<body>
+
+		<div id="wrapper">
+			<header id="header">
+				<h1 class="title" >
+					웹 프로그래밍 완전 정복
+				</h1>
+				<h2 class= "subtitle">
+					건국대학교 컴퓨터공학부
+				</h2>
+			</header>
+			<nav id="navigation">
+
+				<div class = "pull-left">
+					<ul class = "outer-menu">
+						<li class="outer-menu-item">HTML5</li>
+						<li class="outer-menu-item">CSS3</li>
+						<li class="outer-menu-item">JavaScript</li>
+					</ul>
+
+
+				</div>
+
+				<div class="pull-right">
+					<input type="text" class="input-search">
+					<input type="submit" class="input-search-submit" value="검색">
+				</div>
+
+			</nav>
+			<div id="content">
+
+				<section id = "main-section">
+					<article>
+						<div class = "article-header">
+							<h1 class = "article-title">
+								HTML5 개요와 활용
+							</h1>
+							<p class = "article-date">
+								2026년 3월 16일
+							</p>
+						</div>
+						<div class = "article-body">
+							<img src="430x280.svg" width="430" height="280">
+							<p> 어젯밤에 맛있는 밥을 먹은 나 ㄷㄷ</p>
+
+						</div>
+					</article>
+					<article>
+						<div class = "article-header">
+							<h1 class = "article-title">
+								HTML5 개요와 활용
+							</h1>
+							<p class = "article-date">
+								2026년 3월 16일
+							</p>
+						</div>
+						<div class = "article-body">
+							<img src="430x280.svg" width="430" height="280">
+							<p> 어젯밤에 맛있는 밥을 먹은 나 ㄷㄷ</p>
+
+						</div>
+					</article>
+
+				</section>
+				<aside id="main-aside">
+					<div class="aside-list">
+						<h3>카테고리</h3>
+						<ul>
+							<li><a href="#">데이터</a></li>
+							<li><a href="#">데이터</a></li>
+							<li><a href="#">데이터</a></li>
+							<li><a href="#">데이터</a></li>
+							<li><a href="#">데이터</a></li>
+						</ul>
+					</div>
+					<div class="aside-list">
+						<h3>최근 글</h3>
+						<ul>
+							<li><a href="#">데이터</a></li>
+							<li><a href="#">데이터</a></li>
+							<li><a href="#">데이터</a></li>
+							<li><a href="#">데이터</a></li>
+						</ul>
+					</div>
+				</aside>
+			</div>
+			<footer id="footer">
+				<a href="#">
+					<p>Created By 정지훈</p>
+				</a>
+			</footer>
+		</div>
+	</body>
+	</html>

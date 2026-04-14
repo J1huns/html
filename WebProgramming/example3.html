@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	
+	<title>HTML Web Programming Practice </title>
+	<link href="https://fonts.googleapis.com/css2?family=Diphylleia&display=swap" rel="stylesheet">
+	<style>
+
+		* { margin: 0; padding: 0; }
+		body {width: 960px; margin: 0 auto; font-family: 'Times New Roman', serif;}
+		li{list-style: none;}
+		a{text-decoration: none;}
+		img{border: 0;}
+		header {width:960px; height: 160px; margin: 0 auto; position: relative;}
+		#title {position: absolute; top: 30px; right:20px; font-family: "Diphylleia"}
+		nav {position: absolute; left: 0px; bottom: 0px;}
+		
+		nav > ul {display: flex;}
+		nav > ul > li > a {display: block; border: 1px solid blue; width: 100px; height: 20px; padding: 10px; text-align: center; line-height: 20px;}
+		nav > ul> li > a:hover{color: white; background-color: black;}
+		nav > ul > li:first-child > a {border-radius: 15px 0 0 15px;}
+		nav > ul > li:last-child > a {border-radius: 0 15px 15px 0;}
+		#content {display: flex; width: 960px; margin: 0 auto;  flex-direction:row; justify-content: space-between; position:relative; }
+		section { width: 720px; height: 500px;}
+		aside {width:230px; height: 500px;}
+		#fbox {width: 100px; height: 100px; background-color: yellow; margin-top: 120px; position: absolute; left: 30%; right: 20%;}
+		input:nth-of-type(1) {display: none;}
+		input:nth-of-type(1) ~ div:nth-of-type(1) {display: none;}
+		input:nth-of-type(1):checked ~ div:nth-of-type(1) {display:block; }
+		input:nth-of-type(2) {display: none;}
+		input:nth-of-type(2) ~ div:nth-of-type(2) {display: none;}
+		input:nth-of-type(2):checked ~ div:nth-of-type(2) {display:block; }
+		section.tab-title {display: flex;}
+		section.tab-title > label {
+			display: block; width: 100px; height: 30px; line-height: 30px; text-align: center; border: 1px solid black; background: black; color: white;
+		}
+
+	</style>
+
+</head>
+
+<body>
+	
+	<header id="main-header">
+		<div id = "title">
+			<h1>Weekly Hot Issues</h1>
+		</div>
+		<nav id="navigation">
+			<ul>
+				<li><a href="#">영화</a></li>
+				<li><a href="#">드라마</a></li>
+				<li><a href="#">TV예능</a></li>
+				<li><a href="#">다큐멘터리</a></li>
+				<li><a href="#">뉴스</a></li>
+			</ul>
+		</nav>
+		
+	</header>
+	<div id="content">
+		<section id="section">
+			<div id = "fbox">
+				
+			</div>
+		</section>
+		<aside id="aside">
+			<input id="song" type="radio" name="tab" checked="checked">
+			<input id="movie" type="radio" name="tab">
+			<section class="tab-title">
+				<label for="song">Song Top 5</label>
+				<label for="movie">Movie Top 5</label>
+			</section>
+			<div class="tab-item">
+				<ul>
+					<li><a href="#">Song 1</a></li>
+					<li><a href="#">Song 2</a></li>
+					<li><a href="#">Song 3</a></li>
+					<li><a href="#">Song 4</a></li>
+					<li><a href="#">Song 5</a></li>
+				</ul>
+			</div>
+			<div class = "tab-item">
+				<ul>
+					<li><a href="#">Movie 1</a></li>
+					<li><a href="#">Movie 1</a></li>
+					<li><a href="#">Movie 1</a></li>
+					<li><a href="#">Movie 1</a></li>
+					<li><a href="#">Movie 1</a></li>
+				</ul>
+			</div>
+		</aside>
+
+	</div>
+	<footer id = "footer"></footer>
+
+
+</body>
+
+</html>
